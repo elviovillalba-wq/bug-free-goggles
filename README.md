@@ -1,0 +1,2 @@
+# bug-free-goggles
+COMPATIBILIDADES DE INFORMATICA 
